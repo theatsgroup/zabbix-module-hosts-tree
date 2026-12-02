@@ -65,7 +65,7 @@ else {
 $widget->addItem((new CForm())->setName('host_view')->addClass('is-loading'));
 $widget->show();
 
-$this->addCssFile('modules/zabbix-module-hosts-tree/views/css/bghost.css');
+$this->addCssFile(dirname($this->getAssetsPath()).'/views/css/bghost.css');
 
 (new CScriptTag('
 	view.init('.json_encode([
